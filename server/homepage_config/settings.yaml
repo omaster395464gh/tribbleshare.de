@@ -24,6 +24,9 @@ layout:
   Wetter:
     style: row
     columns: 2
+  Finanzen:
+    style: row
+    columns: 2
 
 providers:
 # openweathermap: openweathermapapikey

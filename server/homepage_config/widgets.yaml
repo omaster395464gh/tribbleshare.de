@@ -5,10 +5,16 @@
 - resources:
     cpu: true
     memory: true
-    disk: /
     uptime: true
-    label: System (cpu | ram | storage | uptime)
+    expanded: true
+    disk: /
+    label: System (cpu | ram | storage tribbie | uptime)
 
+- resources:
+    label: storage nassaja
+    expanded: true
+    disk:
+      - /Multimedia
 
 - search:
     provider: custom

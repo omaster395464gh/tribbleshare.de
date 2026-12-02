@@ -28,6 +28,15 @@
           url: http://nassaja.follow-inconnu.ts.net:8083/
           username: homepage
           password: ***********************
+- Finanzen:
+     - Firefly III:
+         icon: firefly.png
+         href: http://nassaja.follow-inconnu.ts.net:9080/
+         description: A free and open source personal finance manager
+     - Ghostfolio:
+         icon: http://nassaja.follow-inconnu.ts.net:3333/favicon.ico
+         href: http://nassaja.follow-inconnu.ts.net:3333/
+         description: Open Source Wealth Management Software
 
 - Wetter:
     - Weimar:
