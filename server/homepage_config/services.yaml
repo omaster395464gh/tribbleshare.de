@@ -28,6 +28,15 @@
           url: http://nassaja.follow-inconnu.ts.net:8083/
           username: homepage
           password: ***********************
+- Test:
+    - Vaultwarden (Test):
+        icon: vaultwarden.png
+        href: https://nassaja.follow-inconnu.ts.net:8000/
+        description: free, open-source, self-hosted password-manager server
+    - Music Assistant (Test):
+        icon: https://www.music-assistant.io/favicon.ico
+        href: http://nassaja.follow-inconnu.ts.net:8095/
+        description: Bring the music you love - from your personal collection or streaming services - into one library, to enjoy on speakers you already own.
 - Finanzen:
     - Firefly III:
         icon: firefly.png
