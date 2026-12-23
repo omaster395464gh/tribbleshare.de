@@ -1,5 +1,5 @@
  requests~=2.34.2
  ocrmypdf~=17.15.1
  python-dotenv~=1.2.4
- openai~=3.72.0
+ openai~=3.74.1
  tenacity~=9.2.1
